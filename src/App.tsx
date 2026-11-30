@@ -440,6 +440,15 @@ function Partners() {
             <span className="partner-tag">{t.partners.transporterTag}</span>
             <img src="img/logo-transporter.png" alt={t.partners.transporterAlt} />
           </div>
+          <div className="partner-card reveal">
+            <img src="img/logo-copacabana-palace.png" alt="Copacabana Palace" />
+          </div>
+          <div className="partner-card reveal delay">
+            <img src="img/logo-fairmont.png" alt="Fairmont Rio de Janeiro Copacabana" />
+          </div>
+          <div className="partner-card reveal delay2">
+            <img src="img/logo-sofitel.png" alt="Sofitel" />
+          </div>
         </div>
       </div>
     </section>
