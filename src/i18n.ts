@@ -459,7 +459,7 @@ export const pt: typeof en = {
     tabSponsor: "Projeto completo · Índia no Carnaval do Rio de Janeiro",
     tabCamarote: "Ingressos adicionais",
     descSponsor: (p: string) => `Inclui o camarote e o patrocínio do tributo da escola de samba à Índia (${p} por convite).`,
-    descCamarote: (p: string) => `Apenas o camarote e os serviços (${p} por convite). O tributo da escola de samba não está incluído.`,
+    descCamarote: (p: string) => `Ingressos adicionais para o camarote e os serviços (${p} por convite). O tributo da escola de samba não está incluído.`,
     quota: "Cota",
     guests: "convidados",
     invitations: "convites",
