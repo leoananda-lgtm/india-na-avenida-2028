@@ -45,6 +45,7 @@ export default function App() {
       <Legacy />
       <Quotas />
       <Sponsorship />
+      <Social />
       <Activations />
       <Media />
       <Travel />
@@ -631,6 +632,27 @@ function Sponsorship() {
         <div className="incentive reveal">
           <h4>{t.sponsorship.incentiveTitle}</h4>
           <p>{t.sponsorship.incentive}</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Social() {
+  const t = useT();
+  return (
+    <section id="social" className="section alt">
+      <div className="wrap">
+        <p className="eyebrow gold">{t.social.eyebrow}</p>
+        <h2>{t.social.h2}</h2>
+        <p className="lead-small">{t.social.lead}</p>
+        <div className="benefits">
+          {t.social.items.map(([h, p], i) => (
+            <div key={h} className={`benefit reveal ${i === 1 ? "delay" : i === 2 ? "delay2" : ""}`}><h4>{h}</h4><p>{p}</p></div>
+          ))}
+        </div>
+        <div className="family reveal" style={{ marginTop: 28 }}>
+          <p><strong>{t.social.closing}</strong></p>
         </div>
       </div>
     </section>

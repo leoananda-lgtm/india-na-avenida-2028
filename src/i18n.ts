@@ -170,6 +170,18 @@ export const en = {
     cta: "Explore Sponsorship Opportunities",
     alt: "Hardcover commemorative book, Brazil and India: A Friendship Between Two Cultures",
   },
+  social: {
+    eyebrow: "Social impact",
+    h2: "A Carnival that stays in the community.",
+    lead: "The samba school selected for the project will nominate a social project in the community where it is based. Through it, the tribute to India becomes lasting impact for the young people who live there.",
+    items: [
+      ["Youth training", "Job skills and training, delivered through the social project of the school."],
+      ["India workshops", "Workshops on Indian culture: music, dance, cuisine, language and textiles."],
+      ["Cultural programmes", "Programmes that bring young people closer to India and its traditions."],
+      ["Community actions", "Other initiatives defined together with the school and the community."],
+    ] as [string, string][],
+    closing: "Brazil and India, brothers in culture, and in the future of the community.",
+  },
   quotas: {
     eyebrow: "Quotas and pricing",
     h2: "Choose your quota. Price scales with the number of guests.",
@@ -452,6 +464,18 @@ export const pt: typeof en = {
     taglineText: "Torne-se parceiro de um marco cultural e diplomático que vai muito além do desfile de Carnaval.",
     cta: "Conheça as oportunidades de patrocínio",
     alt: "Livro comemorativo de capa dura, Brasil e Índia: Uma amizade entre duas culturas",
+  },
+  social: {
+    eyebrow: "Impacto social",
+    h2: "Um Carnaval que fica na comunidade.",
+    lead: "A escola de samba selecionada para o projeto indicará um projeto social da comunidade onde está localizada. Por meio dele, o tributo à Índia se transforma em impacto duradouro para os jovens que vivem ali.",
+    items: [
+      ["Capacitação de jovens", "Formação e qualificação, oferecidas pelo projeto social da escola."],
+      ["Workshops sobre a Índia", "Oficinas sobre a cultura indiana: música, dança, culinária, idioma e tecidos."],
+      ["Programas culturais", "Programas que aproximam os jovens da Índia e de suas tradições."],
+      ["Ações na comunidade", "Outras iniciativas definidas em conjunto com a escola e a comunidade."],
+    ] as [string, string][],
+    closing: "Brasil e Índia, irmãos na cultura, e no futuro da comunidade.",
   },
   quotas: {
     eyebrow: "Cotas e preços",
