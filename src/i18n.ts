@@ -46,7 +46,7 @@ export const en = {
     proposal2b: "meeting the percussion section (bateria) of the Samba School.",
     p2: ["The", "Private Camarote", "brings guests to Sector 9 of the avenue for the parade nights, with hospitality, service and an India–Brazil programme. The", "Samba School Tribute", "puts India on the avenue itself, with a theme that runs from Cabral's voyage to zebu cattle, spices, Holi, Diwali and the gems of Jaipur."],
     pillars: [
-      { title: "Private Camarote", text: "{n} invitations in packages of 24, 40, 64 and 80, Sector 9, Global Hospitality." },
+      { title: "Private Camarote", text: "{n} invitations in packages of 24, 40, 64, 80, 120 and 160, Sector 9, Global Hospitality." },
       { title: "Samba School Tribute", text: "A parade section dedicated to India, with sponsor visibility on the avenue." },
       { title: "Travel Hub", text: "Hotels, transfers and experiences organised for every guest coming to Rio." },
     ],
@@ -341,7 +341,7 @@ export const pt: typeof en = {
     proposal2b: "encontrando a bateria da Escola de Samba.",
     p2: ["O", "Camarote Privativo", "leva os convidados ao Setor 9 da avenida nas noites de desfile, com hospitalidade, serviço e uma programação Índia–Brasil. O", "Tributo da Escola de Samba", "coloca a Índia na própria avenida, com um enredo que vai da viagem de Cabral aos zebus, especiarias, Holi, Diwali e as joias de Jaipur."],
     pillars: [
-      { title: "Camarote Privativo", text: "{n} convites em pacotes de 24, 40, 64 e 80, Setor 9, Global Hospitality." },
+      { title: "Camarote Privativo", text: "{n} convites em pacotes de 24, 40, 64, 80, 120 e 160, Setor 9, Global Hospitality." },
       { title: "Tributo da Escola de Samba", text: "Um setor do desfile dedicado à Índia, com visibilidade para os patrocinadores na avenida." },
       { title: "Central de Viagem", text: "Hotéis, traslados e experiências organizados para cada convidado que vier ao Rio." },
     ],

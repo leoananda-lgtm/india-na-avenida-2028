@@ -27,6 +27,8 @@ export const QUOTAS: Quota[] = [
   { id: 2, label: "Quota 40", days: [10, 10, 10, 10] },
   { id: 3, label: "Quota 64", days: [16, 16, 16, 16] },
   { id: 4, label: "Quota 80", days: [20, 20, 20, 20] },
+  { id: 5, label: "Quota 120", days: [30, 30, 30, 30] },
+  { id: 6, label: "Quota 160", days: [40, 40, 40, 40] },
 ];
 
 export function quotaInvites(q: Quota) {

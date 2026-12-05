@@ -235,7 +235,7 @@ strong { color: #fff; }
 .toggle button { border: 0; background: transparent; font: inherit; font-weight: 700; padding: 11px 20px; border-radius: 999px; cursor: pointer; color: var(--muted); }
 .toggle button.on { background: var(--gold); color: var(--navy-deep); }
 .calc { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 28px; align-items: start; }
-.calc-pick { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.calc-pick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .chip { border: 1px solid var(--line); background: var(--card); border-radius: 14px; padding: 14px 10px; font: inherit; font-weight: 700; color: var(--text); cursor: pointer; text-align: center; }
 .chip small { display: block; font-weight: 500; color: var(--muted); font-size: .78rem; margin-top: 2px; }
 .chip.on { background: var(--gold); color: var(--navy-deep); border-color: var(--gold); }
@@ -344,7 +344,7 @@ strong { color: #fff; }
   .partner-grid .partner-card:last-child { grid-column: span 2; }
   .kit-grid { grid-template-columns: 1fr 1fr; }
   .pillars, .benefits, .cards { grid-template-columns: 1fr; }
-  .calc-pick { grid-template-columns: repeat(4, 1fr); }
+  .calc-pick { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 640px) {
   .nav { display: none; }
